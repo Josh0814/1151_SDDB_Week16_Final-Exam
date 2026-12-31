@@ -37,3 +37,4 @@ def make_fake_ask():
         )
 
     return fake_ask
+# m3-r1: 已確認 AI 指令包含不要捏造原文沒有的經歷
