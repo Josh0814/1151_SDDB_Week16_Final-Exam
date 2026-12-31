@@ -15,6 +15,8 @@ def run(text, tone):
 
 with gr.Blocks(title="AI 自傳修飾小幫手") as demo:
     gr.Markdown("# AI 自傳修飾小幫手")
+    gr.Markdown("使用說明：貼上 50-800 字的自傳或申請動機，選擇語氣後按「開始改寫」，即可取得改寫結果與 3 條建議。")
+
     text_input = gr.Textbox(label="原文", lines=10, placeholder="貼上自傳或申請動機（50–800 字）")
     tone_input = gr.Dropdown(choices=TONES, label="語氣", value=TONES[0])
     button = gr.Button("開始改寫")
