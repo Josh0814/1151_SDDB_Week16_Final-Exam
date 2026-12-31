@@ -6,6 +6,7 @@ from config import MODEL, SUGGESTION_COUNT
 def build_instruction(text, tone):
     return (
         f"請用「{tone}」的語氣改寫下面這段自傳或申請動機，讓它更通順。\n"
+        "不要捏造原文沒有的經歷。\n"
         "回覆格式：先寫「改寫：」再接改寫後的全文（可以分段）；"
         f"全文寫完後，每一行以「建議：」開頭寫一條修改建議，共 {SUGGESTION_COUNT} 條。\n\n"
         f"原文：\n{text}"
